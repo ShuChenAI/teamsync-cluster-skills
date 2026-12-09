@@ -6,7 +6,7 @@
 
 kit 內附的版本與您的 kit 版本一致；本儲存庫追蹤最新發行版。
 
-授權條款：待公布。
+授權條款：MIT，全文見 [LICENSE](LICENSE)。
 
 ## 安裝
 
@@ -46,6 +46,7 @@ cp -R teamsync-cluster-skills/skills/teamsync-cluster ~/.agents/skills/
 | `.claude-plugin/marketplace.json`、`plugins/teamsync-cluster/` | Claude Code 外掛市集與其唯一的外掛 |
 | `skills/teamsync-cluster/` | 同一個技能，直接複製的資料夾 |
 | `AGENTS.md` | 給讀取 `AGENTS.md` 的代理的指引 |
+| `LICENSE` | MIT 授權條款 |
 
 本儲存庫在每次 kit 發行時由 kit 文件自動產生，不手動編輯。離開技能資料夾的連結會指向公開文件網站的頁面。每個 kit 也在 `system/skills/teamsync-cluster/` 附帶這個技能，連同該版本的指南與指令參考；兩者不同時，以 kit 內附的為準。
 

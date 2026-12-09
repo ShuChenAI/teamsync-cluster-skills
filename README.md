@@ -6,7 +6,7 @@ Agent skills for operating the [TeamSync on-prem kit](https://teamsync-cluster-d
 
 The copy inside your kit matches your kit version; this repository tracks the latest release.
 
-Licence: to be announced.
+Licence: MIT, see [LICENSE](LICENSE).
 
 ## Install
 
@@ -46,6 +46,7 @@ An agent that reads `AGENTS.md` can instead be opened in the clone: [AGENTS.md](
 | `.claude-plugin/marketplace.json`, `plugins/teamsync-cluster/` | The Claude Code plugin marketplace and its one plugin |
 | `skills/teamsync-cluster/` | The same skill as a plain folder to copy |
 | `AGENTS.md` | The pointer for agents that read `AGENTS.md` |
+| `LICENSE` | The MIT licence |
 
 The repository is generated from the kit documentation at each kit release and is never edited by hand. Links that leave the skill point to the pages of the public docs site. Every kit also carries this skill under `system/skills/teamsync-cluster/`, together with the guides and the command reference of that exact version; where they differ, the kit's copy wins.
 

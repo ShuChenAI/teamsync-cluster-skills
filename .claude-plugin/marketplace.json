@@ -8,7 +8,8 @@
     {
       "name": "teamsync-cluster",
       "source": "./plugins/teamsync-cluster",
-      "description": "Use when installing (including the first download from PyPI), upgrading, adopting, diagnosing, backing up or restoring an on-prem TeamSync kit, or changing its licence, add-ons, backend settings, network setup (client networks, proxies, MTU, firewall), push relay, meeting captions keys or AI workspace image."
+      "description": "Use when installing (including the first download from PyPI), upgrading, adopting, diagnosing, backing up or restoring an on-prem TeamSync kit, or changing its licence, add-ons, backend settings, network setup (client networks, proxies, MTU, firewall), push relay, meeting captions keys or AI workspace image.",
+      "license": "MIT"
     }
   ]
 }
